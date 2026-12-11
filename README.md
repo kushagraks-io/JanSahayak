@@ -1,61 +1,91 @@
-# 🇮🇳 JanSahayak – Government Schemes in Your Language
+<div align="center">
 
-**सरकारी योजनाएं, अब आपकी भाषा में।**
+# JanSahayak 🇮🇳
 
-JanSahayak is a modern, multilingual government scheme assistance platform designed to make government welfare schemes more accessible to every Indian citizen.
+**सरकारी योजनाएं, अब आपकी भाषा में। · Government Welfare Schemes in Your Language**
 
-It helps users discover relevant government schemes, check their eligibility, upload required documents, and track application progress through a simple, accessible and user-friendly interface.
+[![React](https://img.shields.io/badge/React-19-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB)](./src/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-7-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6)](./tsconfig.json)
+[![Gemini API](https://img.shields.io/badge/Google_GenAI-Gemini-0F172A?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)](./package.json)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)](./package.json)
+[![Vite](https://img.shields.io/badge/Vite-8-0F172A?style=for-the-badge&logo=vite&logoColor=646CFF)](./vite.config.ts)
 
-## 🎯 Problem Statement
+*A multilingual, AI-assisted civic-tech platform simplifying welfare scheme discovery, eligibility checks, document readiness, and application tracking for Indian citizens in Hindi, Marathi, and English.*
 
-Many Indian citizens struggle to access government welfare schemes because of:
-- Complicated application procedures.
-- Language barriers and English-only information.
-- Difficulty understanding eligibility criteria.
-- Confusing document requirements.
-- Lack of transparent application tracking.
+</div>
 
-## 💡 Our Solution
+---
 
-JanSahayak simplifies the entire journey through an intuitive digital platform.
+## Problem Statement
 
-### ✨ Key Features
+Millions of eligible Indian citizens miss out on public welfare programs because of:
+- Complex eligibility clauses scattered across English-only portals.
+- Unclear required-document checklists prior to visiting local service centers.
+- High friction in tracking application milestones on low-end mobile devices.
 
-- 🌐 **Multilingual Interface:** Hindi, English and Marathi language support.
-- 🎯 **Smart Eligibility Checker:** Helps users understand whether they may qualify for selected schemes.
-- 📄 **Document Upload:** Simple document submission interface with upload status.
-- 📊 **Application Tracking:** Visual application progress and status dashboard.
-- 🤝 **User-Friendly Experience:** Clean, responsive and accessible interface.
-- 📱 **Mobile-First Design:** Optimized for smartphones, tablets and desktops.
-- 🔔 **Progress Updates:** Clear status indicators and next-step guidance.
+## Solution & Capabilities
 
-## 🛠️ Tech Stack
+**JanSahayak** bridges the civic accessibility gap through a mobile-first, multilingual workflow:
 
-- React.js
-- TypeScript / JavaScript
-- Tailwind CSS
-- Vite
-- Lucide Icons
-- Progressive Web App (PWA)
+- **Multilingual Civic UX** — Native support for **Hindi**, **Marathi**, and **English**, designed for first-time digital applicants, farmers, and rural households.
+- **AI-Assisted Scheme Guidance** — Powered by `@google/genai` (Gemini API) to help citizens understand scheme criteria and next steps in plain, conversational language.
+- **Guided Eligibility Screening** — Structured profile matching that surfaces relevant central and state welfare programs.
+- **Document Readiness & Upload Flow** — Clear per-scheme document checklists with real-time upload validation feedback.
+- **Transparent Application Tracker** — Visual stage-by-stage progress dashboard reducing uncertainty after submission.
 
-## 👥 Target Users
+---
 
-- Farmers
-- Rural communities
-- Low-income families
-- First-time government scheme applicants
-- Citizens with limited English proficiency
+## Architecture & Tech Stack
 
-## 🚀 Vision
+| Layer | Technology |
+| :--- | :--- |
+| **Frontend UI** | React 19, TypeScript, Tailwind CSS v4, Motion (`motion`), Lucide Icons |
+| **AI & Server Integration** | `@google/genai` (Google Gemini SDK), Express.js, `dotenv` |
+| **Build & Dev Tooling** | Vite 8, `tsx`, `esbuild` |
 
-Our vision is to make government welfare schemes easier to understand and access, regardless of a citizen's language or digital literacy.
+---
 
-**JanSahayak – Bridging the gap between citizens and government benefits.**
+## Quick Start
 
-## ⚠️ Disclaimer
+### 1. Clone & Install
 
-JanSahayak is a hackathon demonstration project. Eligibility results, document uploads and application statuses are illustrative and are not connected to official government application portals.
+```bash
+git clone https://github.com/kushagraks-io/JanSahayak.git
+cd JanSahayak
+npm install
+```
 
-## ❤️ Built for Social Impact
+### 2. Configure Environment
 
-Designed with the belief that access to government benefits should be simple, inclusive and available in every Indian language.
+Copy `.env.example` to `.env` and add your Gemini API key:
+
+```bash
+cp .env.example .env
+```
+
+### 3. Run Development Server
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+### Typecheck & Production Build
+
+```bash
+npm run lint
+npm run build
+```
+
+---
+
+## Disclaimer
+
+JanSahayak is an independent civic-tech demonstration project built for social impact. Eligibility screenings, document uploads, and tracking timelines are illustrative workflows and are not affiliated with official government portals.
+
+---
+
+## Author
+
+Built by **Kushagra Shukla** — [Portfolio](https://kushagrashukla.dpdns.org/) · [LinkedIn](https://www.linkedin.com/in/kushagrashukla10/) · [GitHub](https://github.com/kushagraks-io)
